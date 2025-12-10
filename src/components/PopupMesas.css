@@ -1,0 +1,50 @@
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3000;
+}
+
+.popup-card.mesas-popup {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  max-width: 400px;
+  width: 90%;
+}
+
+.mesas-grid {
+  margin-top: 15px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.mesa {
+  background: #ff9800;
+  padding: 12px;
+  border-radius: 12px;
+  color: white;
+  text-align: center;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.mesa:hover {
+  background: #f57c00;
+}
+
+.cerrar-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: gray;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+}
+

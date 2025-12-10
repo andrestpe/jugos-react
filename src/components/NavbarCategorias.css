@@ -1,0 +1,25 @@
+.categorias-nav {
+  display: flex;
+  gap: 10px;
+  padding: 12px;
+  overflow-x: auto;
+}
+
+.categoria-btn {
+  padding: 8px 14px;
+  border: none;
+  background: #e0e0e0;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.categoria-btn.active {
+  background: #ff9800;
+  color: white;
+}
+
+.categoria-btn:hover {
+  background: #ffc46b;
+}
